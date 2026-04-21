@@ -1,0 +1,102 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    background-color: black;
+    font-family: Gotu;
+    color: whitesmoke;
+
+}
+
+#main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 20px;
+}
+
+
+#btns{
+  
+  display: flex;
+  column-gap: 30px;
+
+}
+#btns button{
+    height: 35px;
+    width: 80px;
+    border : none ;
+    border-radius: 12px;
+    cursor: pointer;
+    
+}
+#ebtn{
+    background-color: green;
+    color: whitesmoke;
+}
+#dbtn{
+    background-color:whitesmoke;
+    color: black;
+}
+#eform{
+    display:  flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 20px;
+    border: 1px solid whitesmoke;
+    padding: 50px;
+    border-radius: 10px;  
+}
+#eform textarea{
+    width: 300px;
+    height: 100px;
+}
+#eform input{
+    height: 35px;
+    width: 300px;
+    border: 1px solid white;
+    border-radius: 12px;
+    font-size:16px ;
+    color: white;
+    padding-left: 10px;
+}
+#eform button{
+    height: 36px;
+    width : 80px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+#dform{
+    display:  none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 20px;
+    border: 1px solid whitesmoke;
+    padding: 50px;
+    border-radius: 10px;  
+}
+
+#dform input{
+    height: 35px;
+    width: 300px;
+    border: 1px solid white;
+    border-radius: 12px;
+    font-size:16px ;
+    color: white;
+    padding-left: 10px;
+}
+#dform button{
+    height: 36px;
+    width : 80px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
